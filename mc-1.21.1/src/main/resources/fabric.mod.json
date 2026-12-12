@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "outsober_health",
+  "version": "${version}",
+  "name": "healthindecator-bycseshka",
+  "description": "Точное отображение HP вас и противника над шкалой сытости.",
+  "authors": ["cseshka"],
+  "license": "MIT",
+  "icon": "assets/outsober_health/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.outsober.health.OutsoberHealthClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=1.21.1 <1.21.9",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
